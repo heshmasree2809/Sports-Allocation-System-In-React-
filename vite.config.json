@@ -1,0 +1,18 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    host: true,   // allow external access
+    port: 3000,   // keep it fixed on 3000
+    allowedHosts: ["hcy6hf-3000.bytexl.dev"],
+    fs: {
+      strict: false,
+    },
+  },
+  preview: {
+    port: 3000,
+    host: true,
+  }
+});
